@@ -10,6 +10,8 @@ The unit of adoption is one project. Keep its commands, exceptions and spending 
 4. Choose a thin first slice with synthetic data. Name a quick local check and the complete check required before release. Check what a command does before running it. If there is no command yet, record the intended check and leave it unverified.
 5. Run the smallest authorised check. Record the result, the revision it describes and any boundary it could not prove. A test double can establish application behaviour while leaving the live integration unverified.
 
+Keep the root instructions short enough to find the next decision. Write down who can authorise an exception and why the boundary exists. Give each stable mechanical rule one authoritative check and a short pointer explaining how to run it. Keep release and recovery guidance discoverable even if it is rarely used.
+
 For a local-only utility, a short project note and a repeatable test can cover the first slice. Add deployment, database and monitoring controls when the project actually acquires those dependencies.
 
 ## Audit an existing project

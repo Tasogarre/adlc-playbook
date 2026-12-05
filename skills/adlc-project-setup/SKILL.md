@@ -9,5 +9,6 @@ Resolve this skill’s installed link to its source. Read the project instructio
 
 - Identify the target root and any existing conventions. Preserve owner edits and record project-specific exceptions locally.
 - If asked for a setup plan, return proposed changes. For authorised adoption, write the minimum useful pointer and project notes. Use the checkout’s pointer helper if available and appropriate, or add a normal Markdown link to the locally installed playbook. Check the diff and confirm that a repeat would leave unrelated instructions intact.
+- For each new instruction, decide who needs it and when. Put a reliable mechanical check beside the code and link to it. Keep authority, exceptions and recovery steps visible.
 - Select one end-to-end user outcome, one quick check and the release check. Keep paid and live dependencies outside local tests. Load [engineering terms](../../guide/patterns.md) only if a specific risk calls for one.
 - Return the changed paths, observed result, unverified dependencies and next action. A setup request by itself does not enable production changes, external posting or paid services.

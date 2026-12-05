@@ -7,6 +7,7 @@ Build software with coding agents while keeping control of what changes, what it
 | I have an idea for a project. | [Set up a project](skills/adlc-project-setup/SKILL.md) to define one useful first feature and how you will check it. |
 | I already have working software. | [Audit a project](skills/adlc-project-audit/SKILL.md) to see what works, what could go wrong and what to fix first. |
 | My agents or builds are using too much of my plan. | [Review tests and CI](skills/test-ci-optimiser/SKILL.md) to find repeated checks and what each one costs. |
+| Instructions keep repeating or disagreeing. | [Review project instructions](skills/adlc-instruction-audit/SKILL.md) for a recommendation that leaves your files intact. |
 
 ## Try it on one project
 
@@ -14,7 +15,7 @@ Download or clone this repository and keep the files together. Open your project
 
 > Read the project audit skill in the playbook. Review this project without changing anything. Show me the most important finding, what you checked, and how I would know a fix worked.
 
-No account connection or global installation is required. For regular use, link to the playbook’s [agent instructions](AGENTS.md) from your project. To enable skill discovery, link the three folders under `skills/` into the user skill directory for [Codex](https://developers.openai.com/codex/skills/) or [Claude Code](https://code.claude.com/docs/en/skills). Keep existing skills intact and confirm discovery in a fresh session.
+No account connection or global installation is required. For regular use, link to the playbook’s [agent instructions](AGENTS.md) from your project. To enable skill discovery, link the desired folders under `skills/` into the user skill directory for [Codex](https://developers.openai.com/codex/skills/) or [Claude Code](https://code.claude.com/docs/en/skills). Keep existing skills intact and confirm discovery in a fresh session.
 
 ## Inside the guide
 
