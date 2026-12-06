@@ -13,7 +13,15 @@ Build software with coding agents while keeping control of what changes, what it
 
 A full [project audit](skills/adlc-project-audit/SKILL.md) reviews the project from setup through release and recovery. It includes **both** the [instruction audit](skills/adlc-instruction-audit/SKILL.md) and the [test and CI review](skills/test-ci-optimiser/SKILL.md). It examines existing checks and results without starting builds, spending money or editing the project.
 
-For instructions alone, ask “Audit our written rules in **Normal mode**.” This samples important rules and checks what the software actually catches. Ask for [**Intense mode**](skills/adlc-instruction-audit/intense.md) to review every actionable rule in an agreed area, look for missed cases, and preview which rules could become automatic checks. Both modes leave the project untouched. For test coverage, speed or cost alone, ask for the test and CI review directly.
+## When to use Normal or Intense
+
+**Start with Normal** for a first review, routine housekeeping or instructions that repeat or disagree. It samples important rules, follows them to the checks that run and recommends what to keep or automate. Stop there if you have enough evidence to decide.
+
+**Choose [Intense](skills/adlc-instruction-audit/intense.md)** when a specific promise matters to users and you still doubt its protection. Name one area, such as an export. Ask the reviewer to examine each rule there and try a deliberately broken example in a disposable copy. A useful result tells you which mistake the current checks missed, which change is worth approving and what wording still matters.
+
+Both modes leave the project untouched. Any implementation or deletion is a separate decision. For test coverage, speed or cost alone, ask for the [test and CI review](skills/test-ci-optimiser/SKILL.md).
+
+[Try the fictional reading-list example](skills/adlc-instruction-audit/examples/reading-list-export.md) to see why a passing export test can still miss a book.
 
 ## Try it on one project
 
