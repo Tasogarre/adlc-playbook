@@ -9,6 +9,12 @@ Build software with coding agents while keeping control of what changes, what it
 | My agents or builds are using too much of my plan. | [Review tests and CI](skills/test-ci-optimiser/SKILL.md) to find repeated checks and what each one costs. |
 | Instructions keep repeating or disagreeing. | [Review project instructions](skills/adlc-instruction-audit/SKILL.md) for a recommendation that leaves your files intact. |
 
+## What a project audit includes
+
+A full [project audit](skills/adlc-project-audit/SKILL.md) reviews the project from setup through release and recovery. It includes **both** the [instruction audit](skills/adlc-instruction-audit/SKILL.md) and the [test and CI review](skills/test-ci-optimiser/SKILL.md). It examines existing checks and results without starting builds, spending money or editing the project.
+
+For instructions alone, ask “Audit our written rules in **Normal mode**.” This samples important rules and checks what the software actually catches. Ask for [**Intense mode**](skills/adlc-instruction-audit/intense.md) to review every actionable rule in an agreed area, look for missed cases, and preview which rules could become automatic checks. Both modes leave the project untouched. For test coverage, speed or cost alone, ask for the test and CI review directly.
+
 ## Try it on one project
 
 Download or clone this repository and keep the files together. Open your project in your usual coding tool. Give it the local path to this playbook and ask:

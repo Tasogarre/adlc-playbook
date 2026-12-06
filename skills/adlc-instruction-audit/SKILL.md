@@ -7,7 +7,13 @@ description: Review agent-facing instructions for repeated context, drift and ga
 
 Find the smallest change that would save repeated work without losing a decision, a safeguard or someone’s ability to recover. The default deliverable is a short report in the conversation. Do not delete, shorten, move, archive or disable instructions during the audit. Do not add CI jobs, run repository scripts or launch model experiments as a side effect.
 
-## Trace one decision before counting words
+## Choose the depth
+
+**Normal (default).** Trace a small, representative set of consequential rules across the project’s active entry points. Include an existing control, a candidate for automation and a judgement or exception when present. For each mechanical rule, find its actual trigger and determine whether it distinguishes a good example from a bad one. A test with the right name is a starting point. Record cases it misses, even when the suite is green. Stop when more sampling would not change the owner’s next decision.
+
+**Intense (on request).** Use the [intense procedure](intense.md) for a claim-by-claim review of a stated scope, challenging tests with counterexamples and proposing exact checks and retained wording. Both modes are read-only. A narrow request can use either mode without launching the wider project audit.
+
+## Trace rules to evidence
 
 1. Identify the project revision, the coding tool, the working directory and the task. For a broad review, inventory the relevant instruction files, skill entries, scoped rules and design documents. The optional [inventory helper](scripts/inventory.py) lists candidate paths and stored byte sizes at a local Git commit. It reads no document bodies. Add relevant ignored, untracked, global, imported or generated instructions to the coverage notes without collecting secrets.
 2. Separate what is **automatically supplied**, **advertised by name**, **read on demand**, **human reference**, or **unknown**. Inspect the tool’s effective configuration or an authorised session trace if available. File size measures storage. A file-open event alone cannot establish context use or cost.
@@ -20,8 +26,10 @@ Find the smallest change that would save repeated work without losing a decision
 | Permission, privacy, spending, destructive actions, release, rollback, incident recovery, compliance, an exception or an unresolved decision | **Keep and protect.** Preserve the wording and its point of discovery. If outdated or conflicting, name the conflict and its owner. Retain the existing boundary until it is resolved. |
 | A person needs the purpose, trade-off or rare workflow | **Keep.** A routine task cannot measure the value of disaster recovery or explain why a policy exists. |
 | Several passages repeat the same current mechanics | **Point to one source.** Propose a short pointer in a preview. Keep prerequisites, local exceptions and human navigation visible. Check other consumers, including external users. |
-| A stable, deterministic rule can be checked cheaply | **Add proof first.** Prefer an existing type, test or lint. Show a violating case failing and a valid case passing on the actual path. Retain the intent, remedy and who may authorise exceptions. Count maintenance and CI cost. |
+| A stable, deterministic rule can be checked cheaply | **Add proof first.** Prefer an existing type, test or lint. Check a valid case, a violation and any allowed exception. If a proposed check does not yet exist, describe the expected results and label them untested. Retain the intent, remedy and who may authorise exceptions. Count maintenance and CI cost. |
 | A file was never opened, ownership is missing, or reachability is uncertain | **Keep pending evidence.** Silence, age, apparent duplication and a passing suite are insufficient grounds for removal. |
+
+For each automation candidate, name when the check should run, why that point is suitable, what a false alarm would cost, and the exact wording the owner should keep. Choose an earlier local warning for ambiguous cases. Reserve blocking checks for reliable rules with clear exceptions.
 
 Rank by expected benefit, confidence and the cost of being wrong. For a first pass, choose one high-confidence improvement someone can reverse easily. State the recommended action yourself and why it is safe. Do not hand the owner a list of files to judge. For each material finding give the source path and section, audience or loading evidence, consequence of a wrong decision, smallest reversible next step, acceptance check and remaining uncertainty. Where useful, show the proposed wording next to the original in the report. If the recommendation cannot be justified, leave the original alone. An audit never approves its own edits.
 

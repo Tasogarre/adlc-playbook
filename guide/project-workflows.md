@@ -16,6 +16,8 @@ For a local-only utility, a short project note and a repeatable test can cover t
 
 ## Audit an existing project
 
+A full assessment includes the [instruction audit](../skills/adlc-instruction-audit/SKILL.md) and [test and CI review](../skills/test-ci-optimiser/SKILL.md). Bring their evidence into one report alongside the other lifecycle questions. Either can also be requested alone.
+
 Start read-only. Review the project instructions, the last relevant change, tests, release configuration and an existing run result. Do not execute scripts merely to discover what they do. Choose the rows that apply.
 
 | Question | Useful evidence |
