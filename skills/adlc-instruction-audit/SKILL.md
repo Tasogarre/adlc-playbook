@@ -27,6 +27,8 @@ Rank by expected benefit, confidence and the cost of being wrong. For a first pa
 
 ## Worked examples
 
+See [a tested comparison of two agent guides](examples/two-agent-guides.md) for the owner’s decision, the results and the limits of the trial.
+
 - A setup guide and three skill files list supported file extensions. A parser owns the list, but one skill documents an exception for legacy imports. Preview a link to the parser and keep the exception where import reviewers will see it. Verify both a supported extension and the legacy case.
 - A release rule requires the owner’s approval. CI rejects malformed releases but cannot grant approval. Keep the rule in the release path even if every ordinary build passes.
 - A rollback runbook never appeared in two feature sessions. Neither session needed a rollback. Keep the runbook and its entry point. A recovery drill can test whether someone can find and follow it.
