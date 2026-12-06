@@ -11,3 +11,9 @@ Start read-only. Identify the project, the owner’s objective and the most rece
 2. Name what each check proves. Identify any unique operating system, browser, migration, permission or deployed behaviour. Record baseline elapsed time and billed usage separately. If a meter is unavailable, mark it unknown.
 3. Complete the [verification contract](../../templates/verification-contract.md) with project commands, affected-test selection, full coverage and fallback. Where a fast path could accidentally skip all tests, demonstrate that the check rejects that case.
 4. Recommend one improvement with a measurable outcome. For authorised changes only, compare equivalent runs and retain evidence that the expensive job stopped and the required checks still passed.
+
+## Further reading and inspiration
+
+[How to spend fewer GitHub Actions minutes](../../guide/ci-usage.md) covers duplicate triggers, review and merge checks, and signed local results.
+
+[A prompt](https://x.com/poteto/status/2128595523787431957) by [@poteto](https://x.com/poteto) inspired the question of which written rules can be tested and what evidence justifies keeping them. That question informs this review. The playbook’s CI cost and signed-verification practices grew out of earlier project work.

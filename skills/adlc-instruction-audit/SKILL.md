@@ -48,3 +48,7 @@ Use a static review and existing checks first. A separate, authorised experiment
 Before running, choose representative tasks and an edge case, critical pass/fail checks, a quality margin, and a time or token budget. Hold the model, effort, harness, permissions, tools and starting code fixed. Start fresh sessions, vary run order and record which instructions were actually supplied. Prefer deterministic probes and blind review of the resulting artefact. Check the relevant actions and failure traces as well. A good final diff can hide an unsafe intermediate action. Count retries, review and failed runs. If the context or grading leaked, mark the result inconclusive.
 
 A handful of runs is a pilot. Report paired observations and uncertainty. One critical regression vetoes the candidate. An inconclusive comparison keeps the baseline. A favourable pilot may justify a reviewed preview. Preserve the source. If implementation is requested separately, use a small versioned diff, verify discovery and behaviour in each affected tool, and name the exact revert. Keep a separate restorable copy for material outside version control before changing it.
+
+## Inspiration
+
+[A prompt](https://x.com/poteto/status/2128595523787431957) by [@poteto](https://x.com/poteto) inspired the question of which written rules can be tested and what evidence justifies keeping them. This adaptation reports recommendations and preserves the owner’s decision about changing or removing instructions.

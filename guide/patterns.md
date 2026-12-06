@@ -2,6 +2,8 @@
 
 Start with what could go wrong for the person using the software. Pick the term that helps explain that risk and ask for an observable result. These are design choices. Applying all twelve to a small change would usually make it harder to review.
 
+The idea for this guide came from [a post about engineering vocabulary](https://x.com/vineerpasam/status/2128536866387636702) by [@vineerpasam](https://x.com/vineerpasam). The examples and verification questions here are the playbook’s own.
+
 ## When something must stay true
 
 | Term | When it earns its place | What to ask an agent to show |

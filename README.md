@@ -9,6 +9,10 @@ Build software with coding agents while keeping control of what changes, what it
 | My agents or builds are using too much of my plan. | [Review tests and CI](skills/test-ci-optimiser/SKILL.md) to find repeated checks and what each one costs. |
 | Instructions keep repeating or disagreeing. | [Review project instructions](skills/adlc-instruction-audit/SKILL.md) for a recommendation that leaves your files intact. |
 
+## Where the GitHub minutes go
+
+[Spend fewer GitHub Actions minutes](guide/ci-usage.md) walks through duplicate runs, documentation changes, optional reviews, repeated setup and checks that already passed before merge. It also explains when GitHub can trust a signed local result and what still needs to run on GitHub.
+
 ## What a project audit includes
 
 A full [project audit](skills/adlc-project-audit/SKILL.md) reviews the project from setup through release and recovery. It includes **both** the [instruction audit](skills/adlc-instruction-audit/SKILL.md) and the [test and CI review](skills/test-ci-optimiser/SKILL.md). It examines existing checks and results without starting builds, spending money or editing the project.
