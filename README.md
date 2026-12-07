@@ -9,6 +9,32 @@ Build software with coding agents while keeping control of what changes, what it
 | My agents or builds are using too much of my plan. | [Review tests and CI](skills/test-ci-optimiser/SKILL.md) to find repeated checks and what each one costs. |
 | Instructions keep repeating or disagreeing. | [Review project instructions](skills/adlc-instruction-audit/SKILL.md) for a recommendation that leaves your files intact. |
 
+## Install and run your first audit
+
+**In Terminal** on macOS or Linux, with Git and Python 3 installed, run this once for Codex. Use `claude` for Claude Code or `both` for both tools.
+
+```sh
+mkdir -p "$HOME/projects" &&
+git clone https://github.com/Tasogarre/adlc-playbook.git "$HOME/projects/adlc-playbook-public" &&
+python3 "$HOME/projects/adlc-playbook-public/install.py" codex
+```
+
+If you already cloned this edition, run just the last line using your checkout path. The installer links five skills into the selected tool’s default user skills folder. It reports conflicts and preserves existing skills. Keep the checkout where it is. For custom skill folders, Windows without WSL, or a one-off trial, download or clone the repository and give your agent the path to `skills/adlc-project-audit/SKILL.md` directly.
+
+**Prefer to have your agent install it?** Paste this into Codex or Claude Code on macOS or Linux.
+
+```text
+Install the public ADLC Playbook for the coding tool I am using. Clone https://github.com/Tasogarre/adlc-playbook.git into ~/projects/adlc-playbook-public, or reuse that checkout after verifying its origin. Read install.py and run it with python3 and the argument codex or claude for this tool. Preserve existing skills. If a name is taken, tell me how to use the checkout directly. Report the installed paths. Leave my project files unchanged.
+```
+
+**In your coding tool**, open the project you want reviewed and start a fresh chat. Paste this as your first task.
+
+```text
+Use adlc-project-audit on the project open in this chat. Review the written instructions and the tests and CI. Leave the project unchanged. Show the most important finding, what evidence supports it and the smallest fix worth approving.
+```
+
+[Copy prompts for installation verification, project setup, Normal and Intense audits, CI costs and acting on a finding](guide/first-use.md).
+
 ## Where the GitHub minutes go
 
 [Spend fewer GitHub Actions minutes](guide/ci-usage.md) walks through duplicate runs, documentation changes, optional reviews, repeated setup and checks that already passed before merge. It also explains when GitHub can trust a signed local result and what still needs to run on GitHub.
@@ -26,14 +52,6 @@ A full [project audit](skills/adlc-project-audit/SKILL.md) reviews the project f
 Both modes leave the project untouched. Any implementation or deletion is a separate decision. For test coverage, speed or cost alone, ask for the [test and CI review](skills/test-ci-optimiser/SKILL.md).
 
 [Try the fictional reading-list example](skills/adlc-instruction-audit/examples/reading-list-export.md) to see why a passing export test can still miss a book.
-
-## Try it on one project
-
-Download or clone this repository and keep the files together. Open your project in your usual coding tool. Give it the local path to this playbook and ask:
-
-> Read the project audit skill in the playbook. Review this project without changing anything. Show me the most important finding, what you checked, and how I would know a fix worked.
-
-No account connection or global installation is required. For regular use, link to the playbook’s [agent instructions](AGENTS.md) from your project. To enable skill discovery, link the desired folders under `skills/` into the user skill directory for [Codex](https://developers.openai.com/codex/skills/) or [Claude Code](https://code.claude.com/docs/en/skills). Keep existing skills intact and confirm discovery in a fresh session.
 
 ## Inside the guide
 
