@@ -1,0 +1,11 @@
+{
+  "name": "adlc-playbook",
+  "version": "1.0.0",
+  "description": "Set up projects, audit instructions and tests, and reduce repeated CI work with coding agents.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "ADLC Playbook",
+    "shortDescription": "Set up projects, audit instructions and tests, and reduce repeated CI work with coding agents.",
+    "category": "Coding"
+  }
+}

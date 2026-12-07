@@ -11,29 +11,37 @@ Build software with coding agents while keeping control of what changes, what it
 
 ## Install and run your first audit
 
-**In Terminal** on macOS or Linux, with Git and Python 3 installed, run this once for Codex. Use `claude` for Claude Code or `both` for both tools.
+Install the playbook once with the tool you use. You can then call its skills in any project. No checkout or project-folder setup is required.
+
+**Codex** — run these commands in Terminal.
 
 ```sh
-mkdir -p "$HOME/projects" &&
-git clone https://github.com/Tasogarre/adlc-playbook.git "$HOME/projects/adlc-playbook-public" &&
-python3 "$HOME/projects/adlc-playbook-public/install.py" codex
+codex plugin marketplace add Tasogarre/adlc-playbook
+codex plugin add adlc-playbook@adlc-playbook
 ```
 
-If you already cloned this edition, run just the last line using your checkout path. The installer links five skills into the selected tool’s default user skills folder. It reports conflicts and preserves existing skills. Keep the checkout where it is. For custom skill folders, Windows without WSL, or a one-off trial, download or clone the repository and give your agent the path to `skills/adlc-project-audit/SKILL.md` directly.
-
-**Prefer to have your agent install it?** Paste this into Codex or Claude Code on macOS or Linux.
+**Claude Code** — enter each command in Claude Code.
 
 ```text
-Install the public ADLC Playbook for the coding tool I am using. Clone https://github.com/Tasogarre/adlc-playbook.git into ~/projects/adlc-playbook-public, or reuse that checkout after verifying its origin. Read install.py and run it with python3 and the argument codex or claude for this tool. Preserve existing skills. If a name is taken, tell me how to use the checkout directly. Report the installed paths. Leave my project files unchanged.
+/plugin marketplace add Tasogarre/adlc-playbook
+/plugin install adlc-playbook@adlc-playbook
 ```
 
-**In your coding tool**, open the project you want reviewed and start a fresh chat. Paste this as your first task.
+After installation, Claude Code also accepts `/adlc-playbook:adlc-project-audit` to start a project review.
+
+**Prefer to ask your agent?**
 
 ```text
-Use adlc-project-audit on the project open in this chat. Review the written instructions and the tests and CI. Leave the project unchanged. Show the most important finding, what evidence supports it and the smallest fix worth approving.
+Install the ADLC Playbook from Tasogarre/adlc-playbook using this tool’s plugin manager. Use my current tool profile. Leave my project files and existing skills untouched. Confirm the project audit skill is available.
 ```
 
-[Copy prompts for installation verification, project setup, Normal and Intense audits, CI costs and acting on a finding](guide/first-use.md).
+**First run.** Open a fresh chat in the project you want reviewed, then paste this request.
+
+```text
+Use the ADLC project audit on this project. Review the written instructions, tests and CI. Leave everything unchanged. Show the most important finding, the evidence and the smallest fix worth approving.
+```
+
+[More prompts for setup, Normal and Intense audits, CI costs and acting on a finding](guide/first-use.md).
 
 ## Where the GitHub minutes go
 

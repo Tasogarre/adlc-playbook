@@ -1,0 +1,16 @@
+{
+  "name": "adlc-playbook",
+  "owner": {
+    "name": "Tasogarre"
+  },
+  "plugins": [
+    {
+      "name": "adlc-playbook",
+      "source": "./",
+      "description": "Set up projects, audit instructions and tests, and reduce repeated CI work with coding agents."
+    }
+  ],
+  "metadata": {
+    "description": "ADLC Playbook skills for setup, audits, testing and release."
+  }
+}

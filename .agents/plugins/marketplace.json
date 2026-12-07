@@ -1,0 +1,20 @@
+{
+  "name": "adlc-playbook",
+  "interface": {
+    "displayName": "ADLC Playbook"
+  },
+  "plugins": [
+    {
+      "name": "adlc-playbook",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Coding"
+    }
+  ]
+}

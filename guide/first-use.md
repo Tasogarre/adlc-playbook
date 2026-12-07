@@ -1,6 +1,6 @@
 # Give your agent its first playbook task
 
-Open the project you want to work on in your coding tool. Start a fresh chat after installation. Paste one prompt at a time into the chat. If you have only downloaded the playbook, tell your agent where the checkout is and ask it to read the named file under `skills/<skill name>/SKILL.md`. These prompts also work without installing the skills globally.
+Open the project you want to work on in your coding tool. Start a fresh chat after installing the plugin. Paste one prompt at a time. If you already use a manual installation, the same skill names work there.
 
 ## Check the installation
 
@@ -8,7 +8,7 @@ Open the project you want to work on in your coding tool. Start a fresh chat aft
 Find the adlc-project-audit skill. Tell me the path you loaded and name the two specialist reviews it includes. Stop after this check. Do not edit files or start an audit yet.
 ```
 
-The path should be in the checkout you installed or a skill link pointing there. The two reviews cover written project instructions and tests and CI. If the tool cannot find the skill, give it the checkout path and open the file directly.
+The two reviews cover written project instructions and tests and CI. If the agent cannot find the skill, check that the ADLC plugin is installed and enabled in the current profile, then open a fresh chat.
 
 ## Start here for an existing project
 
