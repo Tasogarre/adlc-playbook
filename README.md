@@ -23,7 +23,7 @@ codex plugin add adlc-playbook@adlc-playbook
 **Claude Code** — enter each command in Claude Code.
 
 ```text
-/plugin marketplace add Tasogarre/adlc-playbook
+/plugin marketplace add https://github.com/Tasogarre/adlc-playbook
 /plugin install adlc-playbook@adlc-playbook
 ```
 
@@ -32,7 +32,7 @@ After installation, Claude Code also accepts `/adlc-playbook:adlc-project-audit`
 **Prefer to ask your agent?**
 
 ```text
-Install the ADLC Playbook from Tasogarre/adlc-playbook using this tool’s plugin manager. Use my current tool profile. Leave my project files and existing skills untouched. Confirm the project audit skill is available.
+Use https://github.com/Tasogarre/adlc-playbook as the plugin marketplace and install the ADLC Playbook from it with this tool’s plugin manager. Use my current tool profile. Leave my project files and existing skills untouched. Confirm the project audit skill is available.
 ```
 
 **First run.** Open a fresh chat in the project you want reviewed, then paste this request.
