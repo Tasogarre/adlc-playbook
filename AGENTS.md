@@ -8,4 +8,6 @@ Start with the user's requested outcome and the instructions in the project you'
 - For repeated or conflicting instructions, use the [instruction audit](skills/adlc-instruction-audit/SKILL.md).
 - For a specific engineering decision, consult [patterns](guide/patterns.md), [working with agents](guide/working-with-agents.md), or [project workflows](guide/project-workflows.md).
 
+For teams that have chosen GBrain, see [optional knowledge discovery](topics/knowledge-discovery.md).
+
 Choose the smallest relevant section. When you report results, distinguish what you verified from what you recommend.
